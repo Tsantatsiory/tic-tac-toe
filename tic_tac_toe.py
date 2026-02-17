@@ -43,7 +43,7 @@ def button_click(index):
             if winner == "Draw":
                 messagebox.showinfo("Match nul", "Match nul ! 🤝")
             else:
-                messagebox.showinfo("Gagnant", f"Le joueur {winner} gagne ! 🎉")
+                messagebox.showinfo("Gagnant", f"Le joueur {winner} a gagné ! 🎉")
             reset_game()
         else:
             current_player = "O" if current_player == "X" else "X"
@@ -65,6 +65,11 @@ for i in range(9):
         font=("Arial", 40),
         width=5,
         height=2,
+        bg="#1A1A1A",
+        fg="white",
+        activebackground="#272727",
+        bd=1,
+        relief="ridge",
         command=lambda i=i: button_click(i)
     )
     button.grid(row=i//3, column=i%3)
